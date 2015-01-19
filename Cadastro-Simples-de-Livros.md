@@ -10,4 +10,6 @@
 
 Visualizar listagem / Editar item / Visualizar detalhes do item / Excluir item
 
- 
+### Template
+O template usado pode ser  encontardo em: [Admin-Dashboard](http://startbootstrap.com/template-categories/admin-dashboard/)
+
