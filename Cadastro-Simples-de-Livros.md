@@ -13,3 +13,17 @@ Visualizar listagem / Editar item / Visualizar detalhes do item / Excluir item
 ### Template
 O template usado pode ser  encontardo em: [Admin-Dashboard](http://startbootstrap.com/template-categories/admin-dashboard/)
 
+### EntityFramework
+No desenvolvimento do sistema foi usado o EntityFramework, por essa razão, não uma camada de aplicação. Já que o EntityFramework se encarrega da camada de aplicação. Alguns dos métodos usados: Add, SaveChanges, Find, Remove.
+
+### Contexto
+No contexto tem-se a classe DBLivro que é uma representação do DB.
+
+### Domínio
+No domínio temos a representação de cada uma das tabelas do Banco de Dados.
+
+### Controle de versão
+Para o controle de versão foi usado o SourceTree com o GitHub.
+
+
+
