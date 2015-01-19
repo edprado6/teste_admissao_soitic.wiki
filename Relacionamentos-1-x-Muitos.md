@@ -12,4 +12,5 @@ Cada livro possui uma categoria.
 Cada categoria pode estar relacionada a vários livros.
 
 `public int CategoriaId { get; set; }`
+
 `public virtual Categoria Categoria { get; set; }` 
