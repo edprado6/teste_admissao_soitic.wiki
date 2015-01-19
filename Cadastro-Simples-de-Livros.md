@@ -8,8 +8,8 @@
 
 5. Após inserido os itens (autor, categoria, livro) devem estar disponíveis as seguintes funcionalidades:
 
-Visualizar listagem
-Editar item
+Visualizar listagem/n
+Editar item/n
 Visualizar detalhes do item
 Excluir item
 
