@@ -7,10 +7,10 @@
 4. Ao cadastrar livros as opções de inserção de Autores e Categorias deve estar disponível (dropdowns).
 
 5. Após inserido os itens (autor, categoria, livro) devem estar disponíveis as seguintes funcionalidades:
-   
-   Visualizar listagem
-   Editar item
-   Visualizar detalhes do item
-   Excluir item
+
+Visualizar listagem
+Editar item
+Visualizar detalhes do item
+Excluir item
 
  
